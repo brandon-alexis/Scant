@@ -92,10 +92,7 @@ export function VehiculosPage() {
 
                     <div className="vehicle-catalog__results">
                         <p className="vehicle-catalog__count">
-                            {vehiculosFiltrados.length}{" "}
-                            {vehiculosFiltrados.length === 1
-                                ? "vehículo encontrado"
-                                : "vehículos encontrados"}
+                            {vehiculosFiltrados.length} de {vehiculos.length}
                         </p>
                     </div>
 

@@ -89,10 +89,7 @@ export function AccesoriosPage() {
 
                     <div className="accessory-catalog__results">
                         <p className="accessory-catalog__count">
-                            {accesoriosFiltrados.length}{" "}
-                            {accesoriosFiltrados.length === 1
-                                ? "accesorio encontrado"
-                                : "accesorios encontrados"}
+                            {accesoriosFiltrados.length} de {accesorios.length}
                         </p>
                     </div>
 
