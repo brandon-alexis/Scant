@@ -1,3 +1,4 @@
+import { Footer } from "./Footer";
 import { Navigation } from "./Navigation";
 
 export function Main({ children }) {
@@ -7,6 +8,7 @@ export function Main({ children }) {
             <div className="main">
                 {children}
             </div>
+            <Footer />
         </>
     );
 }
